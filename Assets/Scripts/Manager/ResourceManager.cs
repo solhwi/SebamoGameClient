@@ -48,15 +48,13 @@ public class Singleton<T> : MonoBehaviour where T : Singleton<T>
 			if (instance != null && instance != this)
 			{
 				Destroy(gameObject);
-				return;
 			}
 			else
 			{
 				DontDestroyOnLoad(gameObject);
+				OnAwakeInstance();
 			}
 		}
-
-		OnAwakeInstance();
 	}
 
 	private void OnDestroy()
