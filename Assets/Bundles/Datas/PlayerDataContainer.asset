@@ -69,7 +69,7 @@ MonoBehaviour:
     - Frame_01
   - type: 0
     playerGroup: Exp
-    playerName: "\uC194"
+    playerName: "\uC194\uD718"
     playerTileOrder: 76
     hasDiceCount: 3
     profileComment: 
